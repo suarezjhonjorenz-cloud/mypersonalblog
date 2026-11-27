@@ -1,0 +1,142 @@
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #171717;
+    color: white;
+    font-family: Arial, sans-serif;
+}   
+/* NAVIGATION */
+header {
+    background-color: #111111;
+    padding: 10px 8%;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: #b99aff;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+.navbar a:hover,
+.navbar a.active {
+    color: #b99aff;
+}
+/* GIF BANNER */
+.banner {
+    height: 280px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.15),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/home-banner.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hobbies-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    min-height: 500px;
+    padding: 50px 8%;
+}
+.hobbies-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+}
+.hobbies-content {
+    max-width: 650px;
+    text-align: center;
+}
+/* HOME CONTENT */
+.home-content {
+    min-height: 400px;
+    text-align: center;
+    padding: 50px 20px;
+}
+.home-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.home-content h2 {
+    color: #c4a5ff;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.home-content p {
+    font-size: 25px;
+    margin-bottom: 20px;    
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #cccccc;
+}
+/* HOME LINKS */
+.home-links {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+.home-links a {
+    color: white;
+    font-size: 18px;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+.home-links a:hover {
+    color: #b99aff;
+}
+/* FOOTER */
+footer {
+    background-color: #111111;
+    text-align: center;
+    padding: 20px;
+    color: #888888;
+    font-size: 13px;
+}
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .banner {
+        height: 180px;
+    }
+    .home-content h1 {
+        font-size: 28px;
+    }
+    .home-links {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+}
